@@ -28,6 +28,7 @@ En el ámbito de la seguridad en la nube, auditar e identificar fallos de diseñ
 
 El repositorio está organizado en bloques técnicos indexados de forma secuencial, alineados con los objetivos de las rutas AZ-900 (Fundamentals) y AZ-104 (Administrator):
 
+```text
 .
 ├── 📄 README.md                        # Presentación global del portafolio (Este archivo)
 │
@@ -46,7 +47,7 @@ El repositorio está organizado en bloques técnicos indexados de forma secuenci
 └── 📁 04-Monitorizacion-Auditoria/     # Visibilidad y recolección de eventos críticos
     ├── 📄 README.md                    # Configuración de Log Analytics Workspaces y consultas KQL
     └── 📁 diagramas/                   # Flujo de ingesta y centralización de logs de seguridad
-
+````
 ---
 
 ## Plantilla de Documentación de los Casos de Estudio
