@@ -1,4 +1,4 @@
-# ☁️ Azure Cloud Security & Architecture Portfolio
+# Azure Cloud Security & Architecture Portfolio
 ### Análisis de Arquitectura Segura, Hardening y Gobernanza en Microsoft Azure
 
 Este repositorio está dedicado al análisis técnico, diseño de arquitecturas seguras y revisión de configuraciones de seguridad en entornos de **Microsoft Azure**. 
@@ -7,7 +7,7 @@ Como **Analista de Ciberseguridad Junior** con enfoque en la defensa táctica (B
 
 ---
 
-## 🌐 Convención de Nomenclatura e Idioma (UI Language Policy)
+## Convención de Nomenclatura e Idioma (UI Language Policy)
 
 Para garantizar la claridad técnica y alineación con los entornos corporativos reales, este portfolio aplica la siguiente regla lingüística:
 * **Análisis y Documentación:** Redactados completamente en **Español** para facilitar la explicación lógica de los controles defensivos.
@@ -15,7 +15,7 @@ Para garantizar la claridad técnica y alineación con los entornos corporativos
 
 ---
 
-## 🛡️ Enfoque Metodológico: Cloud Security Architecture Review
+## Enfoque Metodológico: Cloud Security Architecture Review
 
 En el ámbito de la seguridad en la nube, auditar e identificar fallos de diseño sobre el papel es tan crítico como mitigar incidentes en producción. Este portfolio se centra en la **Revisión de Arquitectura Segura**:
 1. **Modelado de Amenazas:** Identificación de vectores de ataque sobre el diseño conceptual de los servicios de Azure.
@@ -24,7 +24,7 @@ En el ámbito de la seguridad en la nube, auditar e identificar fallos de diseñ
 
 ---
 
-## 📂 Estructura del Portafolio
+## Estructura del Portafolio
 
 El repositorio está organizado en bloques técnicos indexados de forma secuencial, alineados con los objetivos de las rutas AZ-900 (Fundamentals) y AZ-104 (Administrator):
 
@@ -49,7 +49,7 @@ El repositorio está organizado en bloques técnicos indexados de forma secuenci
 
 ---
 
-## 📝 Plantilla de Documentación de los Casos de Estudio
+## Plantilla de Documentación de los Casos de Estudio
 
 Cada subcarpeta contiene su propio archivo explicativo estructurado bajo el mismo estándar de auditoría:
 1. **Objetivo del Caso de Estudio:** El problema o requerimiento del entorno de negocio.
@@ -60,7 +60,7 @@ Cada subcarpeta contiene su propio archivo explicativo estructurado bajo el mism
 
 ---
 
-## 🚀 Sobre Mí
+## Sobre Mí
 * **Nombre:** Daniel Montoro Sánchez
 * **Rol:** Junior Cybersecurity Analyst
 * **Formación Base:** Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)
